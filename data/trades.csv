@@ -1,0 +1,19 @@
+id,account,date,time,pair,otc,direction,stake,payout_pct,expiry_min,candle_min,rule,trend,stoch,rsi,entry_price,result,profit,reason
+1,real,2026-07-27,17:41,USD/JPY,yes,SELL,1,92,30,1,,,,,,LOSS,-1,
+2,real,2026-07-27,19:44,USD/PHP,yes,SELL,1,92,30,1,,,,,,WIN,0.92,
+3,real,2026-07-27,20:16,USD/CNH,yes,BUY,1,92,30,1,,,,,,WIN,0.92,
+4,real,2026-07-27,23:12,AUD/CAD,yes,BUY,1,92,30,1,,,,,,WIN,0.92,
+5,real,2026-07-28,00:15,AUD/CAD,yes,BUY,1,92,30,1,,,,,,WIN,0.92,
+6,real,2026-07-28,01:20,AUD/CAD,yes,SELL,1,92,30,1,,,,,,LOSS,-1,
+7,real,2026-07-29,06:21,NZD/USD,yes,SELL,1,92,30,1,,,,,,WIN,0.92,
+8,real,2026-07-29,19:27,USD/IDR,yes,BUY,1,92,30,1,,,,,,LOSS,-1,
+9,real,2026-08-01,14:28,USD/CHF,yes,SELL,2,92,30,1,,,,,,LOSS,-2,
+10,real,2026-08-02,00:31,USD/ARS,yes,SELL,1,92,30,1,,,,,,LOSS,-1,
+11,demo,2026-12-16,21:44,AUD/CAD,no,BUY,1,89,30,1,,,,,,WIN,0.89,
+12,demo,2026-12-16,22:18,AUD/CAD,no,BUY,1,89,30,1,,,,,,WIN,0.89,
+13,demo,2026-12-17,03:50,EUR/USD,yes,BUY,1,92,30,1,pullback,up,low,low,,WIN,0.92,pullback to the red MA in an uptrend; context read from the 03:17 screenshot
+14,demo,2026-12-17,04:36,EUR/USD,yes,BUY,1,92,30,1,pullback,up,high,high,1.0857,WIN,0.92,pullback in uptrend; context read from the 04:04 screenshot
+15,demo,2026-12-17,05:09,EUR/USD,yes,BUY,1,92,30,1,pullback,up,low,low,,WIN,0.92,dip in uptrend; context read from the 04:38 screenshot
+16,demo,2026-12-17,09:04,USD/CHF,yes,BUY,1,90,30,1,,up,high,high,,WIN,0.9,context read from the 08:33 screenshot
+17,demo,2026-12-17,12:18,USD/CHF,yes,SELL,1,92,30,1,breakout,up,low,low,,WIN,0.92,after failed breakout / breakdown below the red MA; context read from the 11:47 screenshot
+18,demo,2026-12-17,13:06,USD/CHF,yes,SELL,1,92,30,1,breakout,down,low,low,0.84527,,,lower high then close below the red MA; context read from the 13:03 and 13:06 screenshots; outcome not recorded
