@@ -17,3 +17,5 @@ id,account,date,time,pair,otc,direction,stake,payout_pct,expiry_min,candle_min,r
 16,demo,2026-12-17,09:04,USD/CHF,yes,BUY,1,90,30,1,,up,high,high,,WIN,0.9,context read from the 08:33 screenshot
 17,demo,2026-12-17,12:18,USD/CHF,yes,SELL,1,92,30,1,breakout,up,low,low,,WIN,0.92,after failed breakout / breakdown below the red MA; context read from the 11:47 screenshot
 18,demo,2026-12-17,13:06,USD/CHF,yes,SELL,1,92,30,1,breakout,down,low,low,0.84527,,,lower high then close below the red MA; context read from the 13:03 and 13:06 screenshots; outcome not recorded
+19,demo,2026-12-23,21:16,USD/JPY,no,BUY,1,91,30,1,pullback,up,mid,mid,161.71,WIN,0.91,"dip to white/red MA after V-recovery from 161.565 (higher lows, higher high 161.73); red MA flat, early trend; stoch ~60 falling at entry; context read from the 21:13 and 21:16 screenshots"
+20,demo,2026-12-23,21:52,USD/JPY,no,BUY,1,91,30,1,pullback,up,low,low,,WIN,0.91,"pullback to rising red MA (~161.77) after 161.83 high; stoch ~20-25, RSI ~30; entered on green close; context read from the 21:49 and 21:51 screenshots; entry price not seen"
